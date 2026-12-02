@@ -2,6 +2,7 @@
 // src/components/admin/AdminSidebar.tsx
 
 import Link from "next/link"
+import ChristmasTree from "@/components/ChristmasTree"
 import { usePathname } from "next/navigation"
 import { signOut } from "next-auth/react"
 import type { Role } from "@prisma/client"
@@ -137,6 +138,7 @@ export default function AdminSidebar({ user }: Props) {
               ADMIN
             </div>
           </div>
+          <ChristmasTree style={{ marginLeft: "auto" }} />
         </div>
       </div>
 
